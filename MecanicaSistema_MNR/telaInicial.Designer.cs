@@ -39,13 +39,17 @@
             button9 = new Button();
             menuStrip1 = new MenuStrip();
             cadastroToolStripMenuItem = new ToolStripMenuItem();
-            consultaToolStripMenuItem = new ToolStripMenuItem();
-            ajustesToolStripMenuItem = new ToolStripMenuItem();
-            ajudaToolStripMenuItem = new ToolStripMenuItem();
-            sobreToolStripMenuItem = new ToolStripMenuItem();
-            configuraçõesToolStripMenuItem = new ToolStripMenuItem();
             clientesToolStripMenuItem = new ToolStripMenuItem();
             fornecedoresToolStripMenuItem = new ToolStripMenuItem();
+            consultaToolStripMenuItem = new ToolStripMenuItem();
+            ajustesToolStripMenuItem = new ToolStripMenuItem();
+            configuraçõesToolStripMenuItem = new ToolStripMenuItem();
+            ajudaToolStripMenuItem = new ToolStripMenuItem();
+            sobreToolStripMenuItem = new ToolStripMenuItem();
+            ordemDeServiçosToolStripMenuItem = new ToolStripMenuItem();
+            peçasToolStripMenuItem = new ToolStripMenuItem();
+            veículosToolStripMenuItem = new ToolStripMenuItem();
+            orçamentosToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -55,7 +59,7 @@
             button1.Name = "button1";
             button1.Size = new Size(220, 78);
             button1.TabIndex = 0;
-            button1.Text = "button1";
+            button1.Text = "Clientes";
             button1.UseVisualStyleBackColor = true;
             // 
             // button2
@@ -64,7 +68,7 @@
             button2.Name = "button2";
             button2.Size = new Size(220, 78);
             button2.TabIndex = 1;
-            button2.Text = "button2";
+            button2.Text = "Fornecedores";
             button2.UseVisualStyleBackColor = true;
             // 
             // button3
@@ -73,7 +77,7 @@
             button3.Name = "button3";
             button3.Size = new Size(220, 78);
             button3.TabIndex = 2;
-            button3.Text = "button3";
+            button3.Text = "Ordem de Serviços";
             button3.UseVisualStyleBackColor = true;
             // 
             // button4
@@ -82,7 +86,7 @@
             button4.Name = "button4";
             button4.Size = new Size(220, 78);
             button4.TabIndex = 5;
-            button4.Text = "button4";
+            button4.Text = "Financeiro";
             button4.UseVisualStyleBackColor = true;
             // 
             // button5
@@ -91,7 +95,7 @@
             button5.Name = "button5";
             button5.Size = new Size(220, 78);
             button5.TabIndex = 4;
-            button5.Text = "button5";
+            button5.Text = "Veículos";
             button5.UseVisualStyleBackColor = true;
             // 
             // button6
@@ -100,7 +104,7 @@
             button6.Name = "button6";
             button6.Size = new Size(220, 78);
             button6.TabIndex = 3;
-            button6.Text = "button6";
+            button6.Text = "Peças";
             button6.UseVisualStyleBackColor = true;
             // 
             // button7
@@ -109,7 +113,7 @@
             button7.Name = "button7";
             button7.Size = new Size(220, 78);
             button7.TabIndex = 8;
-            button7.Text = "button7";
+            button7.Text = "Configurações";
             button7.UseVisualStyleBackColor = true;
             // 
             // button8
@@ -118,7 +122,7 @@
             button8.Name = "button8";
             button8.Size = new Size(220, 78);
             button8.TabIndex = 7;
-            button8.Text = "button8";
+            button8.Text = "Relatórios";
             button8.UseVisualStyleBackColor = true;
             // 
             // button9
@@ -127,7 +131,7 @@
             button9.Name = "button9";
             button9.Size = new Size(220, 78);
             button9.TabIndex = 6;
-            button9.Text = "button9";
+            button9.Text = "Orçamentos";
             button9.UseVisualStyleBackColor = true;
             // 
             // menuStrip1
@@ -142,10 +146,22 @@
             // 
             // cadastroToolStripMenuItem
             // 
-            cadastroToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { clientesToolStripMenuItem, fornecedoresToolStripMenuItem });
+            cadastroToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { clientesToolStripMenuItem, fornecedoresToolStripMenuItem, ordemDeServiçosToolStripMenuItem, peçasToolStripMenuItem, veículosToolStripMenuItem, orçamentosToolStripMenuItem });
             cadastroToolStripMenuItem.Name = "cadastroToolStripMenuItem";
             cadastroToolStripMenuItem.Size = new Size(99, 29);
             cadastroToolStripMenuItem.Text = "Cadastro";
+            // 
+            // clientesToolStripMenuItem
+            // 
+            clientesToolStripMenuItem.Name = "clientesToolStripMenuItem";
+            clientesToolStripMenuItem.Size = new Size(270, 34);
+            clientesToolStripMenuItem.Text = "Clientes";
+            // 
+            // fornecedoresToolStripMenuItem
+            // 
+            fornecedoresToolStripMenuItem.Name = "fornecedoresToolStripMenuItem";
+            fornecedoresToolStripMenuItem.Size = new Size(270, 34);
+            fornecedoresToolStripMenuItem.Text = "Fornecedores";
             // 
             // consultaToolStripMenuItem
             // 
@@ -160,6 +176,12 @@
             ajustesToolStripMenuItem.Size = new Size(85, 29);
             ajustesToolStripMenuItem.Text = "Ajustes";
             // 
+            // configuraçõesToolStripMenuItem
+            // 
+            configuraçõesToolStripMenuItem.Name = "configuraçõesToolStripMenuItem";
+            configuraçõesToolStripMenuItem.Size = new Size(228, 34);
+            configuraçõesToolStripMenuItem.Text = "Configurações";
+            // 
             // ajudaToolStripMenuItem
             // 
             ajudaToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { sobreToolStripMenuItem });
@@ -170,27 +192,33 @@
             // sobreToolStripMenuItem
             // 
             sobreToolStripMenuItem.Name = "sobreToolStripMenuItem";
-            sobreToolStripMenuItem.Size = new Size(270, 34);
+            sobreToolStripMenuItem.Size = new Size(161, 34);
             sobreToolStripMenuItem.Text = "Sobre";
             sobreToolStripMenuItem.Click += sobreToolStripMenuItem_Click;
             // 
-            // configuraçõesToolStripMenuItem
+            // ordemDeServiçosToolStripMenuItem
             // 
-            configuraçõesToolStripMenuItem.Name = "configuraçõesToolStripMenuItem";
-            configuraçõesToolStripMenuItem.Size = new Size(270, 34);
-            configuraçõesToolStripMenuItem.Text = "Configurações";
+            ordemDeServiçosToolStripMenuItem.Name = "ordemDeServiçosToolStripMenuItem";
+            ordemDeServiçosToolStripMenuItem.Size = new Size(270, 34);
+            ordemDeServiçosToolStripMenuItem.Text = "Ordem de Serviços";
             // 
-            // clientesToolStripMenuItem
+            // peçasToolStripMenuItem
             // 
-            clientesToolStripMenuItem.Name = "clientesToolStripMenuItem";
-            clientesToolStripMenuItem.Size = new Size(270, 34);
-            clientesToolStripMenuItem.Text = "Clientes";
+            peçasToolStripMenuItem.Name = "peçasToolStripMenuItem";
+            peçasToolStripMenuItem.Size = new Size(270, 34);
+            peçasToolStripMenuItem.Text = "Peças";
             // 
-            // fornecedoresToolStripMenuItem
+            // veículosToolStripMenuItem
             // 
-            fornecedoresToolStripMenuItem.Name = "fornecedoresToolStripMenuItem";
-            fornecedoresToolStripMenuItem.Size = new Size(270, 34);
-            fornecedoresToolStripMenuItem.Text = "Fornecedores";
+            veículosToolStripMenuItem.Name = "veículosToolStripMenuItem";
+            veículosToolStripMenuItem.Size = new Size(270, 34);
+            veículosToolStripMenuItem.Text = "Veículos";
+            // 
+            // orçamentosToolStripMenuItem
+            // 
+            orçamentosToolStripMenuItem.Name = "orçamentosToolStripMenuItem";
+            orçamentosToolStripMenuItem.Size = new Size(270, 34);
+            orçamentosToolStripMenuItem.Text = "Orçamentos";
             // 
             // telaInicial
             // 
@@ -237,5 +265,9 @@
         private ToolStripMenuItem fornecedoresToolStripMenuItem;
         private ToolStripMenuItem configuraçõesToolStripMenuItem;
         private ToolStripMenuItem sobreToolStripMenuItem;
+        private ToolStripMenuItem ordemDeServiçosToolStripMenuItem;
+        private ToolStripMenuItem peçasToolStripMenuItem;
+        private ToolStripMenuItem veículosToolStripMenuItem;
+        private ToolStripMenuItem orçamentosToolStripMenuItem;
     }
 }

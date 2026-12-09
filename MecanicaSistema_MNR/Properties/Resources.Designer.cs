@@ -69,5 +69,15 @@ namespace MecanicaSistema_MNR.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap artworks_cGZzsSI3LHT0NyfC_CV1j9Q_t500x500 {
+            get {
+                object obj = ResourceManager.GetObject("artworks-cGZzsSI3LHT0NyfC-CV1j9Q-t500x500", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }
