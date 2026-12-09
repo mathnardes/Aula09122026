@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaMecanica_MNR", "SistemaMecanica_MNR\SistemaMecanica_MNR.csproj", "{00D8CAA8-D748-4FF9-B3E5-5258C9B5F460}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00D8CAA8-D748-4FF9-B3E5-5258C9B5F460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00D8CAA8-D748-4FF9-B3E5-5258C9B5F460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00D8CAA8-D748-4FF9-B3E5-5258C9B5F460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00D8CAA8-D748-4FF9-B3E5-5258C9B5F460}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {900C1437-8294-4800-B24E-BDC094918DD0}
+	EndGlobalSection
+EndGlobal
